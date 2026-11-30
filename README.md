@@ -1,5 +1,5 @@
 # Mycobacterium tuberculosis: Biosafety Risk & Containment Profiler
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697477.svg)](https://doi.org/10.5281/zenodo.24697477)
 A 5-module computational biosafety and biophysical modeling pipeline integrating *H37Rv* protein hydrophobicity, Risk Group 3 / BSL-3 containment protocols, Wells-Riley airborne transmission physics, bacillary clearance kinetics, and layered laboratory infection prevention for *Mycobacterium tuberculosis*.
 
 ## Pipeline Architecture
